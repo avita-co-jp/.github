@@ -9,15 +9,11 @@ title: "[Task]: "
 ## Related Links
 <!-- 関連する Issue や判断の根拠になったコメントなどのリンクを記載する -->
 
-- 
+-
 
 ## Description
-<!-- Taskの概要を記載する。（User Storyと同じFormatで誰のためにするか、何をするか、なぜするかで記載する）-->
+<!-- Taskの概要を記載する。（User Storyと同じFormatで誰のためにするか、何をするか、なぜするかで記載する） -->
 
-## Out of Scope
-<!-- この Issue では対応しないと決めたことを記載する。 -->
-
-- 
 
 ## Completion Criteria
 <!-- 完了したと判断できる条件を、1 項目に 1 つずつ記載する。
@@ -33,6 +29,11 @@ The <主語> shall <常に満たすこと>
 -->
 
 - [ ]
+
+## Out of Scope
+<!-- この Issue では対応しないと決めたことを記載する。 -->
+
+-
 
 ## Feature Flag
 <!-- Feature Flagの名称を記載する -->

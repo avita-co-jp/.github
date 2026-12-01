@@ -9,15 +9,11 @@ title: "[User Story]: "
 ## Related Links
 <!-- 関連する Issue や判断の根拠になったコメントなどのリンクを記載する -->
 
-- 
+-
 
 ## User Story
 <!-- User Storyは一行で 誰が(Who) 何をしたいか(What) なぜしたいか(Why) の項目を記載する -->
 
-## Out of Scope
-<!-- この Issue では対応しないと決めたことを記載する。 -->
-
-- 
 
 ## Acceptance Criteria
 <!-- PM が受け入れを判断できるよう、利用者から見た結果を、下記の形式で具体的に記載する。
@@ -37,6 +33,11 @@ Given:
 When:
 Then:
 And:
+
+## Out of Scope
+<!-- この Issue では対応しないと決めたことを記載する。 -->
+
+-
 
 ## Design
 <!-- Figma のデザインリンク、デザイン画像、今の画面のスクリーンショットなどを記載する -->
